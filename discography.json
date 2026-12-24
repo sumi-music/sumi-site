@@ -452,5 +452,17 @@
     "url": "https://linkco.re/QCP789m2",
     "apple": "6838256521",
     "spotify": "4DQ1nLrChu4jiAiGw6mXME"
+  },
+  {
+    "id": "moonlight",
+    "title": "moonlight",
+    "title_en": "moonlight",
+    "date": "2027-01-01",
+    "type": "Single",
+    "tags": [],
+    "tcid": "2084344",
+    "jacket": "https://www.tunecore.co.jp/s3pna/tcj-image-production/u580179/r2084344/itd2084344.png",
+    "url": "https://linkco.re/pnzp87nB",
+    "apple": "6840603338"
   }
 ]
